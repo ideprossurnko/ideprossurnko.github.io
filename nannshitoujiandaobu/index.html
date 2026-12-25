@@ -1,0 +1,672 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男女石头剪刀布_男女石头剪刀布规则_情侣石头剪刀布玩法</title>
+<meta name="description" content="男女石头剪刀布官网提供情侣石头剪刀布玩法、规则解析、恋爱决策小游戏、趣味挑战与互动攻略，让两人相处更有趣。">
+<meta name="keywords" content="男女石头剪刀布,情侣石头剪刀布,石头剪刀布玩法,恋爱小游戏,情侣互动游戏">
+<link rel="canonical" href="https://www.nannvshitoujiandaobu.example/">
+<meta property="og:title" content="男女石头剪刀布_男女石头剪刀布规则_情侣石头剪刀布玩法">
+<meta property="og:description" content="探索男女石头剪刀布的情侣玩法、规则技巧与趣味挑战，用一局小游戏为恋爱增加仪式感。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3b5bdb;
+  --brand-dark:#2741a6;
+  --brand-soft:#e8ecff;
+  --accent:#f0625d;
+  --accent-soft:#ffe9e8;
+  --ink:#172033;
+  --muted:#5b6478;
+  --line:#dfe3ee;
+  --bg:#f6f7fb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(36,52,96,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:system-ui,-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+button{cursor:pointer}
+.container{width:min(1120px,92vw);margin:0 auto}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:1000;
+}
+.skip-link:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid #94a7ff;outline-offset:3px;border-radius:6px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(223,227,238,.9);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.02em;color:var(--brand-dark)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:.25rem;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.55rem .8rem;border-radius:999px;color:var(--muted);font-weight:600;transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:.45rem .7rem;color:var(--ink);
+}
+
+/* Hero */
+.hero{
+  padding:4.2rem 0 3.6rem;
+  background:linear-gradient(135deg,#eef1ff 0%,#ffffff 48%,#fff0ef 100%);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;background:var(--brand-soft);color:var(--brand-dark);
+  padding:.32rem .8rem;border-radius:999px;font-weight:700;font-size:.86rem;letter-spacing:.04em;
+}
+h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.18;margin:.9rem 0 1rem;letter-spacing:-.02em}
+.highlight{color:var(--brand)}
+.hero p{color:var(--muted);font-size:1.05rem;margin:0 0 1.6rem;max-width:44rem}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.8rem 1.25rem;border-radius:14px;font-weight:800;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(59,91,219,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-soft)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:26px;padding:1.2rem;box-shadow:var(--shadow);
+  transform:rotate(1.2deg);
+}
+.hero-card img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.hero-actions{display:flex;gap:.5rem;margin-top:.9rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .85rem;color:var(--muted);
+  transition:.2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Sections */
+section{padding:4.2rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.55rem,3.2vw,2.2rem);line-height:1.3;margin:.4rem 0 .7rem}
+.section-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  box-shadow:0 4px 16px rgba(36,52,96,.05);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d3ff}
+.card h3{margin:.3rem 0 .55rem;font-size:1.12rem}
+.card p{margin:0;color:var(--muted)}
+.icon{
+  width:2.5rem;height:2.5rem;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:.7rem;
+}
+.tag{
+  display:inline-block;font-size:.78rem;font-weight:800;padding:.2rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:#b83b37;margin-bottom:.5rem;
+}
+
+/* Game */
+.game-panel{
+  background:linear-gradient(135deg,var(--brand-dark),#4d66d8 62%,#6c7ee6);
+  color:#fff;border-radius:28px;padding:2rem;box-shadow:var(--shadow);
+}
+.game-panel h2{margin:.2rem 0 .5rem}
+.game-panel p{color:#e3e8ff}
+.game-layout{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:center;margin-top:1.3rem}
+.game-visual{
+  min-height:220px;border-radius:20px;background:rgba(255,255,255,.1);display:grid;place-items:center;
+  border:1px solid rgba(255,255,255,.18);font-size:4rem;letter-spacing:.4rem;
+}
+.game-result{font-size:1.25rem;font-weight:800;margin-top:.7rem;min-height:1.8em}
+.game-buttons{display:flex;gap:.65rem;flex-wrap:wrap;margin:1rem 0}
+.game-buttons button{
+  border:none;border-radius:14px;padding:.8rem 1.1rem;background:#fff;color:var(--brand-dark);font-weight:800;
+  min-width:5.5rem;transition:.2s;
+}
+.game-buttons button:hover{transform:translateY(-2px);background:var(--accent-soft)}
+.score{display:flex;gap:1.5rem;margin-top:1.2rem;font-weight:700}
+.score span{font-size:1.4rem}
+.share-line{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.share-line button{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.08);color:#fff;border-radius:999px;
+  padding:.45rem .9rem;
+}
+.share-line button:hover{background:rgba(255,255,255,.18)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem}
+.search-row{display:flex;gap:.6rem;margin-bottom:1rem;max-width:30rem}
+.search-row input{
+  flex:1;border:1px solid var(--line);border-radius:14px;padding:.7rem .9rem;background:#fff;color:var(--ink);
+}
+.search-row input:focus{border-color:var(--brand)}
+.topic-meta{display:flex;align-items:center;justify-content:space-between;margin-top:.8rem;gap:.6rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .7rem;color:var(--muted);
+  font-weight:700;transition:.2s;
+}
+.like-btn:hover{border-color:var(--accent);color:#b83b37;background:var(--accent-soft)}
+.like-btn.liked{background:var(--accent);color:#fff;border-color:var(--accent)}
+.empty{display:none;padding:1.5rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);text-align:center;background:#fff}
+
+/* FAQ */
+.faq-list{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:#bcc9ff}
+summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--brand);font-weight:900}
+details[open] summary::after{content:"－"}
+details p{color:var(--muted);margin:.7rem 0 0}
+
+/* Stats / Trust */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.55rem;color:var(--brand-dark)}
+.stat span{color:var(--muted);font-size:.9rem}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:26px;padding:2rem;display:flex;
+  align-items:center;justify-content:space-between;gap:1.5rem;box-shadow:var(--shadow);
+}
+.cta h2{margin:.2rem 0 .4rem}
+.cta p{margin:0;color:var(--muted)}
+
+/* Footer */
+footer{background:#172033;color:#dce2f5;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;margin:.2rem 0 .7rem}
+footer p{color:#aeb8d3;margin:0}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer a{color:#cbd4ef}
+footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;color:#94a0c2;font-size:.9rem}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#172033;color:#fff;
+  padding:.75rem 1rem;border-radius:12px;opacity:0;pointer-events:none;transition:.25s;z-index:300;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:3rem;height:3rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-dark);box-shadow:var(--shadow);font-size:1.2rem;display:none;z-index:200;
+}
+.to-top.visible{display:grid;place-items:center}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .game-layout{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:4vw;right:4vw;top:100%;background:#fff;border:1px solid var(--line);
+    border-radius:16px;box-shadow:var(--shadow);padding:.6rem;flex-direction:column;align-items:stretch;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .footer-bottom{flex-direction:column}
+  section{padding:3rem 0}
+  .game-panel{padding:1.3rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"男女石头剪刀布",
+  "url":"https://www.nannvshitoujiandaobu.example/",
+  "description":"男女石头剪刀布官网提供情侣石头剪刀布玩法、规则解析、恋爱决策小游戏、趣味挑战与互动攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"男女石头剪刀布"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#home" aria-label="男女石头剪刀布首页">男女<span>石头剪刀布</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">首页</a></li>
+        <li><a href="#play">玩法</a></li>
+        <li><a href="#game">在线对战</a></li>
+        <li><a href="#scenes">情侣场景</a></li>
+        <li><a href="#topics">攻略文章</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">情侣互动 · 轻松决策</span>
+        <h1>男女石头剪刀布，让两个人的小决定更有趣</h1>
+        <p>男女石头剪刀布不只是童年游戏，也是一套适合情侣、朋友和搭档使用的轻量互动方式。从谁点外卖、周末去哪儿，到纪念日的小惊喜，一局石头剪刀布就能把选择变成有仪式感的共同记忆。这里提供规则说明、趣味玩法、在线小对战和可收藏的攻略内容。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#game">立即玩一局</a>
+          <a class="btn btn-ghost" href="#topics">查看攻略</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=80" alt="情侣在室内玩男女石头剪刀布互动游戏，笑着做出手势" loading="lazy">
+        <div class="hero-actions">
+          <span class="chip active">石头</span>
+          <span class="chip">剪刀</span>
+          <span class="chip">布</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="play">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">基础规则</span>
+        <h2>男女石头剪刀布怎么玩才公平又有趣</h2>
+        <p>规则越简单，越需要双方事先约定。清楚说明输赢结果和特殊平局处理方式，才能让男女石头剪刀布真正服务亲密关系，而不是制造小矛盾。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">✊</div>
+          <h3>标准三局两胜</h3>
+          <p>双方同时出拳，石头赢剪刀，剪刀赢布，布赢石头。通常采用三局两胜制，节奏短、反馈快，适合快速决定晚餐吃什么。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🧾</div>
+          <h3>先约定惩罚与奖励</h3>
+          <p>建议在开始前说清楚输的一方承担什么，比如洗碗、选电影或准备周末早餐。结果要与生活相关，避免过度加码。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">🤝</div>
+          <h3>平局时换手势</h3>
+          <p>连续平局可约定加赛一局，或双方同时换一个手势。也可以把平局视为共同奖励，比如一起选一件小礼物。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="game">
+    <div class="container">
+      <div class="game-panel">
+        <span class="eyebrow" style="background:rgba(255,255,255,.16);color:#fff">在线小对战</span>
+        <h2>和电脑来一局男女石头剪刀布</h2>
+        <p>点击按钮选择石头、剪刀或布，系统会即时给出双方手势与结果。玩法仅作娱乐参考，重点是帮助两个人快速热身，找到轻松的沟通节奏。</p>
+        <div class="game-layout">
+          <div class="game-visual" id="gameVisual" aria-live="polite">✊ ✌ ✋</div>
+          <div>
+            <div class="game-buttons">
+              <button type="button" data-move="rock">石头</button>
+              <button type="button" data-move="scissors">剪刀</button>
+              <button type="button" data-move="paper">布</button>
+            </div>
+            <div class="game-result" id="gameResult">选择你的手势开始游戏。</div>
+            <div class="score">
+              <div>胜：<span id="winCount">0</span></div>
+              <div>平：<span id="tieCount">0</span></div>
+              <div>负：<span id="loseCount">0</span></div>
+            </div>
+            <div class="share-line">
+              <button type="button" id="shareBtn">复制分享提示</button>
+              <button type="button" id="resetBtn">重置比分</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">生活场景</span>
+        <h2>把男女石头剪刀布用进日常生活</h2>
+        <p>适合的男女石头剪刀布场景应当轻松、可控、有共识。下面这些玩法经过简化，适合情侣在通勤、晚餐和周末安排中随手使用。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">晚餐决策</span>
+          <h3>今晚吃什么，一局定方向</h3>
+          <p>先列两个双方都能接受的选择，再用男女石头剪刀布决定。比如火锅或家常菜、面条或米饭。这样既能减少纠结，也能让选择过程更有参与感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">周末安排</span>
+          <h3>宅家还是出门，输赢各有惊喜</h3>
+          <p>把选项换成看展、散步、做饭或看电影。赢的人决定主活动，输的人负责补充细节，让周末计划既有主导权，也保留共同商量空间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">家务分工</span>
+          <h3>谁去拿快递，谁负责收桌子</h3>
+          <p>家务类男女石头剪刀布更适合短周期、低风险任务。建议配合轮换表使用，避免总是由同一个人承担琐事，保持关系里的公平感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">纪念日惊喜</span>
+          <h3>礼物方向由一局游戏决定</h3>
+          <p>提前准备三个价位相近的小惊喜，再由手势结果决定顺序。重点在于共同参与，不必追求昂贵礼物，仪式感和用心程度更重要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topics-title">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">攻略与资讯</span>
+        <h2 id="topics-title">男女石头剪刀布攻略文章</h2>
+        <p>使用标签或搜索快速筛选内容。文章聚焦玩法设计、沟通技巧和互动小点子，帮助情侣把简单游戏用得更有温度。</p>
+      </div>
+      <div class="search-row">
+        <label for="searchInput" class="skip-link">搜索攻略</label>
+        <input id="searchInput" type="search" placeholder="搜索玩法、场景或技巧…" aria-label="搜索攻略文章">
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="文章标签筛选">
+        <button class="chip active" type="button" data-tag="all">全部</button>
+        <button class="chip" type="button" data-tag="玩法">玩法</button>
+        <button class="chip" type="button" data-tag="沟通">沟通</button>
+        <button class="chip" type="button" data-tag="场景">场景</button>
+        <button class="chip" type="button" data-tag="心理">心理</button>
+      </div>
+      <div class="grid-3" id="topicGrid">
+        <article class="card topic-card" data-tag="玩法" data-keywords="规则 三局两胜 平局 手势">
+          <span class="tag">玩法</span>
+          <h3>三局两胜的节奏感为什么更受欢迎</h3>
+          <p>短回合让双方更快进入状态，也减少等待。建议每局结束后简单确认结果，再进入下一局，避免因为手势快慢产生争议。</p>
+          <div class="topic-meta">
+            <button class="like-btn" type="button" data-likes="128">点赞 <b>128</b></button>
+            <span>2026/12/18</span>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="沟通" data-keywords="表达 倾听 关系 约定">
+          <span class="tag">沟通</span>
+          <h3>输赢之前先确认边界，互动会更轻松</h3>
+          <p>男女石头剪刀布适合用来做小决定，但不适合替重大选择背书。把可玩游戏的事项列清楚，能让表达更直接，也更容易倾听彼此。</p>
+          <div class="topic-meta">
+            <button class="like-btn" type="button" data-likes="96">点赞 <b>96</b></button>
+            <span>2026/12/12</span>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="场景" data-keywords="约会 周末 晚餐 家务">
+          <span class="tag">场景</span>
+          <h3>五个适合情侣石头剪刀布的小场景</h3>
+          <p>从选电影到定散步路线，从洗碗顺序到周末早餐菜式，这些场景的共同点是低风险、可补救，适合用一局游戏增加生活趣味。</p>
+          <div class="topic-meta">
+            <button class="like-btn" type="button" data-likes="154">点赞 <b>154</b></button>
+            <span>2026/12/08</span>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="心理" data-keywords="亲密关系 仪式感 公平">
+          <span class="tag">心理</span>
+          <h3>小游戏里的公平感来自清晰规则</h3>
+          <p>当规则提前说清楚，输赢就不会被过度解读。情侣之间把石头剪刀布当作调剂，而不是评判谁更爱谁的工具，关系会更松弛。</p>
+          <div class="topic-meta">
+            <button class="like-btn" type="button" data-likes="87">点赞 <b>87</b></button>
+            <span>2026/12/04</span>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="玩法" data-keywords="变体 手势 创意">
+          <span class="tag">玩法</span>
+          <h3>三个不复杂的手势变体玩法</h3>
+          <p>可以加入“同时换手势”“连续平局双倍积分”等轻量变体，但仍以经典规则为基础，确保第一次参与的双方都能快速理解。</p>
+          <div class="topic-meta">
+            <button class="like-btn" type="button" data-likes="112">点赞 <b>112</b></button>
+            <span>2026/11/29</span>
+          </div>
+        </article>
+        <article class="card topic-card" data-tag="沟通" data-keywords="情绪 复盘 轻松">
+          <span class="tag">沟通</span>
+          <h3>游戏结束后，一句轻松复盘很加分</h3>
+          <p>例如问一句“下次你想赢还是想平局”，比追问结果更有趣。把男女石头剪刀布变成聊天入口，能自然带出彼此的真实偏好。</p>
+          <div class="topic-meta">
+            <button class="like-btn" type="button" data-likes="73">点赞 <b>73</b></button>
+            <span>2026/11/24</span>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的文章，试试其他关键词或切换标签。</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="stats" aria-label="平台数据概览">
+        <div class="stat"><strong>12</strong><span>精选玩法场景</span></div>
+        <div class="stat"><strong>36</strong><span>互动攻略文章</span></div>
+        <div class="stat"><strong>7.8k</strong><span>月度阅读与收藏</span></div>
+        <div class="stat"><strong>4.9</strong><span>用户趣味评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于男女石头剪刀布的常见问题</h2>
+        <p>以下问答帮助新朋友快速了解规则、场景和注意事项。点击问题即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <details open>
+          <summary>男女石头剪刀布适合用来决定哪些事情？</summary>
+          <p>适合低风险、可调整的小决定，例如晚餐选择、观影顺序、家务分配和周末活动。重大消费、健康决策和关系承诺不适合只靠游戏决定。</p>
+        </details>
+        <details>
+          <summary>连续平局应该怎么处理？</summary>
+          <p>常见做法是双方加赛一局，或同时换一个手势。也可以约定平局时共同完成一件小事，让结果不只有输赢两种感受。</p>
+        </details>
+        <details>
+          <summary>情侣玩游戏时如何避免争执？</summary>
+          <p>开始前明确出拳节奏、输赢标准和奖励惩罚，过程中尊重同时出手。若一方不想继续，应允许暂停，游戏服务于关系而不是相反。</p>
+        </details>
+        <details>
+          <summary>在线对战结果能作为真实决策依据吗？</summary>
+          <p>在线页面只提供娱乐和参考。真正做决定时，仍应结合双方意愿和现实条件，把游戏当作沟通的起点。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>准备好来一局了吗</h2>
+          <p>把男女石头剪刀布分享给对方，选一个小场景，用轻松的方式开启今天的共同决定。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#game">开始游戏</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>男女石头剪刀布</h3>
+        <p>专注于情侣石头剪刀布玩法、规则说明与生活场景互动的轻量内容平台，让每一个小决定都多一点轻松和默契。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#play">基础玩法</a></li>
+          <li><a href="#game">在线对战</a></li>
+          <li><a href="#scenes">情侣场景</a></li>
+          <li><a href="#topics">攻略文章</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用说明</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#home">网站首页</a></li>
+          <li><a href="#topics">内容筛选</a></li>
+          <li><a href="#game">规则提示</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男女石头剪刀布 · 页面内容仅供娱乐与生活参考</span>
+      <span>移动端优先 · 响应式布局 · 无障碍访问</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  const navToggle=document.getElementById('navToggle');
+  const navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    const open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+    if(navLinks.classList.contains('open')){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  }));
+
+  const moves={rock:'石头',scissors:'剪刀',paper:'布'};
+  const icons={rock:'✊',scissors:'✌',paper:'✋'};
+  let win=0,tie=0,lose=0;
+  const visual=document.getElementById('gameVisual');
+  const result=document.getElementById('gameResult');
+  const winCount=document.getElementById('winCount');
+  const tieCount=document.getElementById('tieCount');
+  const loseCount=document.getElementById('loseCount');
+  const keyMap=Object.keys(moves);
+
+  function play(user){
+    const cpu=keyMap[Math.floor(Math.random()*3)];
+    visual.textContent=icons[user]+' 对 '+icons[cpu];
+    if(user===cpu){
+      tie++; tieCount.textContent=tie;
+      result.textContent='你们都出了'+moves[user]+'，平局，再来一局吧。';
+    }else if(
+      (user==='rock'&&cpu==='scissors')||
+      (user==='scissors'&&cpu==='paper')||
+      (user==='paper'&&cpu==='rock')
+    ){
+      win++; winCount.textContent=win;
+      result.textContent='你出'+moves[user]+'，对方出'+moves[cpu]+'，你赢了这一局。';
+    }else{
+      lose++; loseCount.textContent=lose;
+      result.textContent='你出'+moves[user]+'，对方出'+moves[cpu]+'，这一局对方赢了。';
+    }
+  }
+  document.querySelectorAll('.game-buttons button').forEach(btn=>{
+    btn.addEventListener('click',()=>play(btn.dataset.move));
+  });
+  document.getElementById('resetBtn').addEventListener('click',()=>{
+    win=tie=lose=0;
+    winCount.textContent='0';tieCount.textContent='0';loseCount.textContent='0';
+    visual.textContent='✊ ✌ ✋';
+    result.textContent='比分已重置，选择手势重新开始。';
+  });
+
+  const toast=document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(()=>toast.classList.remove('show'),2200);
+  }
+  document.getElementById('shareBtn').addEventListener('click',()=>{
+    showToast('分享提示：把本页推荐给另一半，一起玩一局男女石头剪刀布吧。');
+  });
+  document.getElementById('copyLinkBtn').addEventListener('click',()=>{
+    const url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>showToast('页面链接已复制，快分享给对方吧。')).catch(()=>showToast('复制失败，请手动复制地址栏链接。'));
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接。');
+    }
+  });
+
+  const searchInput=document.getElementById('searchInput');
+  const filterBar=document.getElementById('filterBar');
+  const cards=Array.from(document.querySelectorAll('.topic-card'));
+  const emptyState=document.getElementById('emptyState');
+  let currentTag='all';
+
+  function filterCards(){
+    const q=searchInput.value.trim().toLowerCase();
+    let visible=0;
+    cards.forEach(card=>{
+      const tagOk=currentTag==='all'||card.dataset.tag===currentTag;
+      const text=(card.textContent+' '+(card.dataset.keywords||'')).toLowerCase();
+      const searchOk=!q||text.includes(q);
+      const show=tagOk&&searchOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    emptyState.style.display=visible?'none':'block';
+  }
+  filterBar.addEventListener('click',e=>{
+    const btn=e.target.closest('button[data-tag]');
+    if(!btn)return;
+    filterBar.querySelectorAll('.chip').forEach(c=>c.classList.remove('active'));
+    btn.classList.add('active');
+    currentTag=btn.dataset.tag;
+    filterCards();
+  });
+  searchInput.addEventListener('input',filterCards);
+
+  document.querySelectorAll('.like-btn').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const base=parseInt(btn.dataset.likes,10);
+      const liked=btn.classList.toggle('liked');
+      const b=btn.querySelector('b');
+      b.textContent=liked?base+1:base;
+    });
+  });
+
+  const toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',()=>{
+    toTop.classList.toggle('visible',window.scrollY>500);
+  });
+  toTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+})();
+</script>
+</body>
+</html>
